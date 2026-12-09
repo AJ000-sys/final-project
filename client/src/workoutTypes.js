@@ -1,0 +1,1 @@
+export const TYPES = ['Run', 'Lift', 'Yoga', 'Cycling', 'Swim', 'Other'];
